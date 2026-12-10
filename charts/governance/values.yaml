@@ -69,10 +69,6 @@ identity:
   introspectURL: ""
   requestTimeout: 5s
 
-themis:
-  serviceURL: ""
-  requestTimeout: 2s
-
 policySynthesisSchedule:
   enabled: false
   organizationID: ""

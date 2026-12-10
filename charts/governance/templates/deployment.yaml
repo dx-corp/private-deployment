@@ -110,12 +110,6 @@ spec:
               value: {{ .Values.env.maestroFirewallBlockQueue | quote }}
             - name: GOVERNANCE_MAESTRO_POLICY_EVIDENCE_ACK_WAIT
               value: {{ .Values.env.maestroPolicyEvidenceAckWait | quote }}
-            {{- if .Values.themis.serviceURL }}
-            - name: THEMIS_SERVICE_URL
-              value: {{ .Values.themis.serviceURL | quote }}
-            - name: THEMIS_REQUEST_TIMEOUT
-              value: {{ .Values.themis.requestTimeout | quote }}
-            {{- end }}
             {{- if .Values.identity.introspectURL }}
             - name: IDENTITY_INTROSPECT_URL
               value: {{ .Values.identity.introspectURL | quote }}
